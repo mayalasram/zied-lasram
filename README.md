@@ -11,27 +11,25 @@ The contact item in the menu scrolls to the contact section on the homepage. “
 
 ## Adding a photograph
 
-Save the file under the name already set in `content/images.js`. The page picks it up without any other change. Until the file exists, a homepage frame stays empty and labelled. An optional frame, used for exhibitions and sources, stays hidden.
+Upload the file with its original filename. Then set `src` in `content/images.js` to that exact path. Do not rename the photograph to match an old name. Until the file exists, a homepage frame stays empty. An optional frame, used for exhibitions and sources, stays hidden.
 
 Do not point the catalogue at an image you do not have permission to publish. No image is downloaded from another site by this project.
 
-| Key | File | Where it appears |
-| --- | --- | --- |
-| `hero` | `assets/images/hero/hero.jpg` | Homepage opening |
-| `plate1` | `assets/images/artworks/plate-01.jpg` | Large plate |
-| `plate2` | `assets/images/artworks/plate-02.jpg` | Left of the pair |
-| `plate3` | `assets/images/artworks/plate-03.jpg` | Right of the pair |
-| `compassion` | `assets/images/artworks/compassion.jpg` | Source entry for the work |
-| `djerbahood` | `assets/images/djerbahood/erriadh.jpg` | Djerbahood source |
-| `avatars` | `assets/images/exhibitions/avatars-2009.jpg` | 2009 entry |
-| `kairos` | `assets/images/exhibitions/kairos-2016.jpg` | 2016 Kalysté entry |
-| `basel` | `assets/images/exhibitions/bale-2016.jpg` | Basel entry |
-| `jaou` | `assets/images/exhibitions/jaou-2018.jpg` | 2018 entry |
-| `calliste` | `assets/images/exhibitions/calliste-2023.jpg` | 2023 entry |
-| `kapitalis` | `assets/images/press/kapitalis-bale-2016.jpg` | Kapitalis source |
-| `webdo` | `assets/images/press/webdo-calliste-2023.jpg` | Webdo source |
-
-Captions have a French and an English line. Leave a line empty if there is nothing to say. The Djerbahood credit is already filled in.
+| Key | Where it appears |
+| --- | --- |
+| `hero` | Homepage opening |
+| `plate1` | Large plate |
+| `plate2` | Left of the pair |
+| `plate3` | Right of the pair |
+| `compassion` | Source entry for the work |
+| `djerbahood` | Djerbahood source |
+| `avatars` | 2009 entry |
+| `kairos` | 2016 Kalysté entry |
+| `basel` | Basel entry |
+| `jaou` | 2018 entry |
+| `calliste` | 2023 entry |
+| `kapitalis` | Kapitalis source |
+| `webdo` | Webdo source |
 
 ## Adding a source or an exhibition
 
