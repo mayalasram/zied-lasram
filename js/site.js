@@ -142,12 +142,13 @@
         return;
       }
       var img = ensureMedia(figure);
+      var address = encodeURI(item.src);
       img.decoding = "async";
       img.loading = id === "hero" ? "eager" : "lazy";
       if (id === "hero") img.setAttribute("fetchpriority", "high");
       var probe = new Image();
       probe.onload = function () {
-        img.src = item.src;
+        img.src = address;
         img.width = probe.naturalWidth;
         img.height = probe.naturalHeight;
         img.alt = (item.alt && (item.alt[currentLang()] || item.alt.fr)) || "";
@@ -155,13 +156,13 @@
         figure.classList.add("is-ready");
         if (item.zoom) figure.classList.add("can-zoom");
         paintMeta(figure, item, currentLang());
-        if (id === "hero") publishHero(item.src);
+        if (id === "hero") publishHero(address);
       };
       probe.onerror = function () {
         if (item.required) figure.classList.add("is-awaiting");
         else figure.remove();
       };
-      probe.src = item.src;
+      probe.src = address;
     });
   }
 
