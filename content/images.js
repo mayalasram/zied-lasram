@@ -11,8 +11,8 @@
       required: true,
       zoom: false,
       alt: {
-        fr: "Peinture originale de Zied Lasram",
-        en: "Original painting by Zied Lasram"
+        fr: "Portrait de Zied Lasram",
+        en: "Portrait of Zied Lasram"
       },
       caption: { fr: "", en: "" },
       credit: ""
@@ -22,7 +22,7 @@
       required: true,
       zoom: true,
       alt: {
-        fr: "Peinture de Zied Lasram",
+        fr: "Tableau de Zied Lasram",
         en: "Painting by Zied Lasram"
       },
       caption: { fr: "", en: "" },
@@ -33,10 +33,10 @@
       required: true,
       zoom: true,
       alt: {
-        fr: "Peinture de Zied Lasram",
-        en: "Painting by Zied Lasram"
+        fr: "Azure, Zied Lasram",
+        en: "Azure, Zied Lasram"
       },
-      caption: { fr: "", en: "" },
+      caption: { fr: "Azure", en: "Azure" },
       credit: ""
     },
     plate3: {
@@ -44,25 +44,31 @@
       required: true,
       zoom: true,
       alt: {
-        fr: "Peinture de Zied Lasram",
-        en: "Painting by Zied Lasram"
+        fr: "Blue Mood, Zied Lasram",
+        en: "Blue Mood, Zied Lasram"
       },
-      caption: { fr: "", en: "" },
+      caption: { fr: "Blue Mood", en: "Blue Mood" },
       credit: ""
     },
     plate4: {
       src: "Berlin.PNG",
       required: true,
       zoom: true,
-      alt: { fr: "Berlin, Zied Lasram", en: "Berlin, Zied Lasram" },
+      alt: {
+        fr: "Berlin, Zied Lasram",
+        en: "Berlin, Zied Lasram"
+      },
       caption: { fr: "Berlin", en: "Berlin" },
       credit: ""
     },
     plate5: {
-      src: "octopus mosaic.PNG",
-      required: true,
+      src: "",
+      required: false,
       zoom: true,
-      alt: { fr: "Mosaïque au poulpe, Zied Lasram", en: "Octopus mosaic, Zied Lasram" },
+      alt: {
+        fr: "Mosaïque au poulpe, Zied Lasram",
+        en: "Octopus mosaic, Zied Lasram"
+      },
       caption: { fr: "Octopus mosaic", en: "Octopus mosaic" },
       credit: ""
     },
@@ -70,7 +76,10 @@
       src: "Griffonnages.png",
       required: true,
       zoom: true,
-      alt: { fr: "Griffonnages, Zied Lasram", en: "Griffonnages, Zied Lasram" },
+      alt: {
+        fr: "Griffonnages, Zied Lasram",
+        en: "Griffonnages, Zied Lasram"
+      },
       caption: { fr: "Griffonnages", en: "Griffonnages" },
       credit: ""
     },
@@ -78,7 +87,10 @@
       src: "Zied en action.PNG",
       required: true,
       zoom: false,
-      alt: { fr: "Zied Lasram au travail dans l’atelier", en: "Zied Lasram at work in the studio" },
+      alt: {
+        fr: "Zied Lasram au travail dans l’atelier",
+        en: "Zied Lasram at work in the studio"
+      },
       caption: { fr: "Zied en action", en: "Zied en action" },
       credit: ""
     },
@@ -86,15 +98,21 @@
       src: "Zied Lasram photo.PNG",
       required: true,
       zoom: false,
-      alt: { fr: "Zied Lasram dessinant", en: "Zied Lasram drawing" },
-      caption: { fr: "Zied Lasram", en: "Zied Lasram" },
+      alt: {
+        fr: "Zied Lasram dessinant",
+        en: "Zied Lasram drawing"
+      },
+      caption: { fr: "", en: "" },
       credit: ""
     },
     forging: {
       src: "Zied Forging.PNG",
       required: true,
       zoom: false,
-      alt: { fr: "Zied Lasram dans l’atelier", en: "Zied Lasram in the workshop" },
+      alt: {
+        fr: "Zied Lasram dans l’atelier",
+        en: "Zied Lasram in the workshop"
+      },
       caption: { fr: "Forging", en: "Forging" },
       credit: ""
     },
@@ -102,15 +120,32 @@
       src: "Zied Lasram Djerba.PNG",
       required: true,
       zoom: false,
-      alt: { fr: "Zied Lasram à Djerba", en: "Zied Lasram in Djerba" },
+      alt: {
+        fr: "Zied Lasram à Djerba",
+        en: "Zied Lasram in Djerba"
+      },
       caption: { fr: "Djerba", en: "Djerba" },
+      credit: ""
+    },
+    basel: {
+      src: "Zied Lasram Art Basel.PNG",
+      required: true,
+      zoom: false,
+      alt: {
+        fr: "Œuvres de Zied Lasram exposées à Art Basel",
+        en: "Works by Zied Lasram shown at Art Basel"
+      },
+      caption: { fr: "Art Basel", en: "Art Basel" },
       credit: ""
     },
     basel2: {
       src: "Zied Lasram Basel art 2.PNG",
       required: true,
       zoom: false,
-      alt: { fr: "Trois œuvres de Zied Lasram exposées à Bâle", en: "Three works by Zied Lasram shown in Basel" },
+      alt: {
+        fr: "Trois œuvres de Zied Lasram exposées à Bâle",
+        en: "Three works by Zied Lasram shown in Basel"
+      },
       caption: { fr: "Basel", en: "Basel" },
       credit: ""
     },
@@ -118,7 +153,10 @@
       src: "Zied Lasram Article.PNG",
       required: true,
       zoom: false,
-      alt: { fr: "Page imprimée sur Zied Lasram", en: "Printed page about Zied Lasram" },
+      alt: {
+        fr: "Page imprimée sur Zied Lasram",
+        en: "Printed page about Zied Lasram"
+      },
       caption: { fr: "Article", en: "Article" },
       credit: ""
     },
@@ -126,10 +164,7 @@
       src: "",
       required: false,
       zoom: false,
-      alt: {
-        fr: "Exposition Avatars, 2009",
-        en: "Avatars exhibition, 2009"
-      },
+      alt: { fr: "Exposition Avatars, 2009", en: "Avatars exhibition, 2009" },
       caption: { fr: "", en: "" },
       credit: ""
     },
@@ -141,31 +176,14 @@
         fr: "Zied Lasram à Erriadh, Djerba, dans le cadre de Djerbahood",
         en: "Zied Lasram in Erriadh, Djerba, in connection with Djerbahood"
       },
-      caption: {
-        fr: "Erriadh, Djerba",
-        en: "Erriadh, Djerba"
-      },
+      caption: { fr: "Erriadh, Djerba", en: "Erriadh, Djerba" },
       credit: "Galerie Itinerrance / Aline Deschamps"
     },
     kairos: {
       src: "",
       required: false,
       zoom: false,
-      alt: {
-        fr: "Exposition Kairos, Galerie Kalysté, 2016",
-        en: "Kairos exhibition, Galerie Kalysté, 2016"
-      },
-      caption: { fr: "", en: "" },
-      credit: ""
-    },
-    basel: {
-      src: "Zied Lasram Art Basel.PNG",
-      required: false,
-      zoom: false,
-      alt: {
-        fr: "Exposition à la galerie U90, Bâle, 2016",
-        en: "Exhibition at Galerie U90, Basel, 2016"
-      },
+      alt: { fr: "Exposition Kairos, Galerie Kalysté, 2016", en: "Kairos exhibition, Galerie Kalysté, 2016" },
       caption: { fr: "", en: "" },
       credit: ""
     },
@@ -173,10 +191,7 @@
       src: "",
       required: false,
       zoom: false,
-      alt: {
-        fr: "Exposition à la Galerie Kalysté, 2018",
-        en: "Exhibition at Galerie Kalysté, 2018"
-      },
+      alt: { fr: "Exposition à la Galerie Kalysté, 2018", en: "Exhibition at Galerie Kalysté, 2018" },
       caption: { fr: "", en: "" },
       credit: ""
     },
@@ -184,10 +199,7 @@
       src: "",
       required: false,
       zoom: false,
-      alt: {
-        fr: "Exposition Calliste, Galerie Kalysté, 2023",
-        en: "Calliste exhibition, Galerie Kalysté, 2023"
-      },
+      alt: { fr: "Exposition Calliste, Galerie Kalysté, 2023", en: "Calliste exhibition, Galerie Kalysté, 2023" },
       caption: { fr: "", en: "" },
       credit: ""
     },
@@ -195,24 +207,15 @@
       src: "",
       required: false,
       zoom: false,
-      alt: {
-        fr: "Zied Lasram, Compassion, 2025",
-        en: "Zied Lasram, Compassion, 2025"
-      },
-      caption: {
-        fr: "Compassion, 2025",
-        en: "Compassion, 2025"
-      },
+      alt: { fr: "Zied Lasram, Compassion, 2025", en: "Zied Lasram, Compassion, 2025" },
+      caption: { fr: "Compassion, 2025", en: "Compassion, 2025" },
       credit: ""
     },
     kapitalis: {
       src: "",
       required: false,
       zoom: false,
-      alt: {
-        fr: "Article de Kapitalis sur l’exposition de Bâle, 2016",
-        en: "Kapitalis article on the Basel exhibition, 2016"
-      },
+      alt: { fr: "Article de Kapitalis sur l’exposition de Bâle, 2016", en: "Kapitalis article on the Basel exhibition, 2016" },
       caption: { fr: "", en: "" },
       credit: ""
     },
@@ -220,10 +223,7 @@
       src: "",
       required: false,
       zoom: false,
-      alt: {
-        fr: "Article de Webdo sur l’exposition Calliste, 2023",
-        en: "Webdo article on the Calliste exhibition, 2023"
-      },
+      alt: { fr: "Article de Webdo sur l’exposition Calliste, 2023", en: "Webdo article on the Calliste exhibition, 2023" },
       caption: { fr: "", en: "" },
       credit: ""
     }
