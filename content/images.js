@@ -113,7 +113,7 @@
         fr: "Zied Lasram dans l’atelier",
         en: "Zied Lasram in the workshop"
       },
-      caption: { fr: "Forging", en: "Forging" },
+      caption: { fr: "", en: "" },
       credit: ""
     },
     djerba: {
@@ -124,7 +124,7 @@
         fr: "Zied Lasram à Djerba",
         en: "Zied Lasram in Djerba"
       },
-      caption: { fr: "Djerba", en: "Djerba" },
+      caption: { fr: "", en: "" },
       credit: ""
     },
     basel: {
@@ -135,7 +135,7 @@
         fr: "Œuvres de Zied Lasram exposées à Art Basel",
         en: "Works by Zied Lasram shown at Art Basel"
       },
-      caption: { fr: "Art Basel", en: "Art Basel" },
+      caption: { fr: "", en: "" },
       credit: ""
     },
     basel2: {
@@ -146,7 +146,7 @@
         fr: "Trois œuvres de Zied Lasram exposées à Bâle",
         en: "Three works by Zied Lasram shown in Basel"
       },
-      caption: { fr: "Basel", en: "Basel" },
+      caption: { fr: "", en: "" },
       credit: ""
     },
     article: {
@@ -157,7 +157,7 @@
         fr: "Page imprimée sur Zied Lasram",
         en: "Printed page about Zied Lasram"
       },
-      caption: { fr: "Article", en: "Article" },
+      caption: { fr: "", en: "" },
       credit: ""
     },
     avatars: {
