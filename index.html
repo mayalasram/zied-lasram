@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <script>
+    try {
+      var storedLang = localStorage.getItem("zied-lasram-lang");
+      if (storedLang === "en" || storedLang === "fr") document.documentElement.lang = storedLang;
+    } catch (error) {}
+  </script>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zied Lasram — Artiste contemporain</title>
+  <meta name="description" content="Site de Zied Lasram, artiste contemporain tunisien. Œuvres, exposition en cours et contact.">
+  <meta name="author" content="Zied Lasram">
+  <meta name="theme-color" content="#F5F2EC">
+  <meta property="og:title" content="Zied Lasram — Artiste contemporain">
+  <meta property="og:description" content="Site de Zied Lasram, artiste contemporain tunisien. Œuvres, exposition en cours et contact.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:locale:alternate" content="en_GB">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Source+Sans+3:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Zied Lasram",
+    "jobTitle": "Contemporary artist",
+    "nationality": "Tunisian",
+    "email": "ziedlasram@gmail.com",
+    "sameAs": [
+      "https://www.facebook.com/zlasram/",
+      "https://www.instagram.com/zied_lasram/",
+      "https://djerbahood.com/artistes/zied-lasram"
+    ]
+  }
+  </script>
+</head>
+<body data-page="home">
+  <a class="skip" href="#content">
+    <span class="lang-fr">Aller au contenu</span>
+    <span class="lang-en">Skip to content</span>
+  </a>
+  <header class="site-header">
+    <a class="wordmark" href="index.html">Zied Lasram</a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span class="when-closed lang-fr">Menu</span>
+      <span class="when-closed lang-en">Menu</span>
+      <span class="when-open lang-fr">Fermer</span>
+      <span class="when-open lang-en">Close</span>
+    </button>
+    <nav id="site-nav" class="nav-links" aria-label="Navigation">
+      <a href="index.html" aria-current="page">
+        <span class="lang-fr">Accueil</span>
+        <span class="lang-en">Home</span>
+      </a>
+      <a href="exhibitions.html">
+        <span class="lang-fr">Expositions &amp; presse</span>
+        <span class="lang-en">Exhibitions &amp; Press</span>
+      </a>
+      <a href="#exhibiting">
+        <span class="lang-fr">En exposition</span>
+        <span class="lang-en">Exhibiting at</span>
+      </a>
+      <a href="#contact">
+        <span class="lang-fr">Contact</span>
+        <span class="lang-en">Contact</span>
+      </a>
+    </nav>
+    <div class="langs" role="group" aria-label="Langue / Language">
+      <button type="button" data-set-lang="fr" lang="fr" aria-pressed="true">FR</button>
+      <button type="button" data-set-lang="en" lang="en" aria-pressed="false">EN</button>
+    </div>
+  </header>
+
+  <main id="content">
+    <section class="hero">
+      <p class="kicker">
+        <span class="lang-fr">Artiste contemporain · Tunisie</span>
+        <span class="lang-en">Contemporary artist · Tunisia</span>
+      </p>
+      <h1>Zied Lasram</h1>
+      <figure class="frame is-awaiting" data-image="hero" data-ratio="portrait">
+        <div class="frame__media">
+          <img alt="">
+          <p class="frame__await">
+            <span class="lang-fr">Photographie à venir</span>
+            <span class="lang-en">Photograph to come</span>
+            <span class="frame__file">hero/hero.jpg</span>
+          </p>
+        </div>
+      </figure>
+      <a class="scroll-hint" href="#works">
+        <span class="lang-fr">Défiler</span>
+        <span class="lang-en">Scroll</span>
+      </a>
+    </section>
+
+    <section id="works" class="chapter">
+      <div class="prose">
+        <p>
+          <span class="lang-fr">Les peintures publiées ici viennent des photographies originales déposées pour ce site. Aucune image de remplacement n’est montrée à leur place.</span>
+          <span class="lang-en">The paintings published here come from the original photographs placed on this site. No substitute image is shown in their place.</span>
+        </p>
+        <p>
+          <a class="text-link" href="exhibitions.html">
+            <span class="lang-fr">Expositions, projets et sources</span>
+            <span class="lang-en">Exhibitions, projects and sources</span>
+          </a>
+        </p>
+      </div>
+      <figure class="frame is-awaiting" data-image="plate1" data-ratio="wide">
+        <div class="frame__media">
+          <img alt="">
+          <p class="frame__await">
+            <span class="lang-fr">Photographie à venir</span>
+            <span class="lang-en">Photograph to come</span>
+            <span class="frame__file">artworks/plate-01.jpg</span>
+          </p>
+        </div>
+      </figure>
+      <div class="spread">
+        <figure class="frame is-awaiting" data-image="plate2" data-ratio="tall">
+          <div class="frame__media">
+            <img alt="">
+            <p class="frame__await">
+              <span class="lang-fr">Photographie à venir</span>
+              <span class="lang-en">Photograph to come</span>
+              <span class="frame__file">artworks/plate-02.jpg</span>
+            </p>
+          </div>
+        </figure>
+        <figure class="frame is-awaiting" data-image="plate3" data-ratio="tall">
+          <div class="frame__media">
+            <img alt="">
+            <p class="frame__await">
+              <span class="lang-fr">Photographie à venir</span>
+              <span class="lang-en">Photograph to come</span>
+              <span class="frame__file">artworks/plate-03.jpg</span>
+            </p>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="exhibiting" class="chapter exhibiting">
+      <p class="kicker">
+        <span class="lang-fr">Actuellement en exposition</span>
+        <span class="lang-en">Currently exhibiting at</span>
+      </p>
+      <h2>Tobian Art Gallery</h2>
+      <p class="place">
+        <span class="lang-fr">Florence, Italie</span>
+        <span class="lang-en">Florence, Italy</span>
+      </p>
+      <p>
+        <span class="lang-fr">Des œuvres de Zied Lasram sont présentées par la galerie. Cette indication peut être mise à jour. Elle ne décrit pas une représentation exclusive.</span>
+        <span class="lang-en">Works by Zied Lasram are presented by the gallery. This note can be updated. It does not describe an exclusive representation.</span>
+      </p>
+      <div class="links">
+        <a href="https://tobianart.com/" target="_blank" rel="noopener noreferrer">tobianart.com<span class="visually-hidden lang-fr">, nouvel onglet</span><span class="visually-hidden lang-en">, new tab</span></a>
+        <a href="https://tobianart.com/artworks/compassion-zied-lasram/" target="_blank" rel="noopener noreferrer">Compassion, 2025<span class="visually-hidden lang-fr">, nouvel onglet</span><span class="visually-hidden lang-en">, new tab</span></a>
+      </div>
+    </section>
+
+    <section id="contact" class="chapter contact">
+      <h2>
+        <span class="lang-fr">Contact</span>
+        <span class="lang-en">Contact</span>
+      </h2>
+      <ul class="contact-list">
+        <li>
+          <span class="kicker">Email</span>
+          <a href="mailto:ziedlasram@gmail.com">ziedlasram@gmail.com</a>
+        </li>
+        <li>
+          <span class="kicker">Facebook</span>
+          <a href="https://www.facebook.com/zlasram/" target="_blank" rel="noopener noreferrer">facebook.com/zlasram<span class="visually-hidden lang-fr">, nouvel onglet</span><span class="visually-hidden lang-en">, new tab</span></a>
+        </li>
+        <li>
+          <span class="kicker">Instagram</span>
+          <a href="https://www.instagram.com/zied_lasram/" target="_blank" rel="noopener noreferrer">instagram.com/zied_lasram<span class="visually-hidden lang-fr">, nouvel onglet</span><span class="visually-hidden lang-en">, new tab</span></a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year">2026</span> Zied Lasram</p>
+  </footer>
+  <script src="content/images.js"></script>
+  <script src="js/site.js"></script>
+  <script>
+    document.getElementById("year").textContent = String(new Date().getFullYear());
+  </script>
+</body>
+</html>
