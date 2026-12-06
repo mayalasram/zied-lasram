@@ -1,6 +1,6 @@
 /* Image catalogue for the Zied Lasram site.
-   Add or replace a photograph by saving the file at `src`,
-   then write the caption here. Leave `src` unchanged if you can.
+   Upload each photograph with its own filename. Set `src` to that
+   path, exactly as the file is named. Do not rename the photograph.
    required: true  → an empty frame stays visible until the file exists.
    required: false → the frame appears only when the file exists.
    Do not point `src` at an image you do not have permission to use. */
