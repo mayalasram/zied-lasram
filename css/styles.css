@@ -359,6 +359,10 @@ main {
   animation: fade-in 0.9s ease both;
 }
 
+.frame.is-ready .frame__await {
+  display: none;
+}
+
 .frame__await {
   margin: 0;
   padding: 1.5rem;
