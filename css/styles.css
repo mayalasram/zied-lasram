@@ -406,6 +406,77 @@ main {
   margin-top: clamp(2rem, 6vw, 5rem);
 }
 
+.frame--modest {
+  max-width: 72%;
+  margin-inline: auto;
+  margin-top: clamp(2.5rem, 6vw, 4rem);
+}
+
+.spread--pair {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  max-width: 78%;
+  margin-inline: auto;
+}
+
+.spread--pair .frame:first-child {
+  margin-top: 0;
+}
+
+.frame--center {
+  max-width: 36rem;
+  margin-inline: auto;
+  margin-top: clamp(3rem, 8vw, 6rem);
+}
+
+.frame + .frame--center,
+.spread + .frame--center,
+.frame--center + .frame {
+  margin-top: clamp(3rem, 8vw, 6rem);
+}
+
+.frame--titled .frame__meta {
+  margin-top: 1.45rem;
+}
+
+.frame__caption {
+  font-family: var(--serif);
+  font-size: 1.45rem;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+  line-height: 1.2;
+  color: var(--ink);
+}
+
+.pull-end {
+  float: inline-end;
+  width: min(100%, 17.5rem);
+  margin-inline-start: clamp(1.75rem, 4vw, 3.25rem);
+  margin-block-end: 1.25rem;
+}
+
+.heading-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(14rem, 24rem);
+  gap: 1.25rem clamp(1.75rem, 4vw, 3.5rem);
+  align-items: start;
+  margin-bottom: 2rem;
+}
+
+.heading-row h2 {
+  margin-bottom: 0;
+}
+
+.trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: start;
+}
+
+.studio-row {
+  padding-block: clamp(3.5rem, 8vw, 6rem);
+}
+
 .plate-gap {
   margin-top: 0;
 }
@@ -509,6 +580,7 @@ main {
 }
 
 .block {
+  display: flow-root;
   padding-block: clamp(3.5rem, 8vw, 6.5rem);
 }
 
@@ -742,8 +814,22 @@ blockquote footer {
   .reference,
   .reference:not(:has(.frame)),
   .cv li,
-  .cv li:has(.cv-link) {
+  .cv li:has(.cv-link),
+  .heading-row,
+  .trio {
     grid-template-columns: 1fr;
+  }
+
+  .frame--modest,
+  .spread--pair,
+  .frame--center {
+    max-width: 100%;
+  }
+
+  .pull-end {
+    float: none;
+    width: min(100%, 16rem);
+    margin-inline-start: 0;
   }
 
   .spread .frame:first-child {
