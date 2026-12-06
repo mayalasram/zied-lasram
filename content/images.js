@@ -7,7 +7,7 @@
 (function (root) {
   root.IMAGE_CATALOG = {
     hero: {
-      src: "assets/images/hero/hero.jpg",
+      src: "Zied Lasram.png",
       required: true,
       zoom: false,
       alt: {
@@ -18,7 +18,7 @@
       credit: ""
     },
     plate1: {
-      src: "assets/images/artworks/plate-01.jpg",
+      src: "Tableau zied lasram.PNG",
       required: true,
       zoom: true,
       alt: {
@@ -29,7 +29,7 @@
       credit: ""
     },
     plate2: {
-      src: "assets/images/artworks/plate-02.jpg",
+      src: "Azur Zied Lasram.PNG",
       required: true,
       zoom: true,
       alt: {
@@ -40,7 +40,7 @@
       credit: ""
     },
     plate3: {
-      src: "assets/images/artworks/plate-03.jpg",
+      src: "Blue mood Zied Lasram.PNG",
       required: true,
       zoom: true,
       alt: {
@@ -50,8 +50,80 @@
       caption: { fr: "", en: "" },
       credit: ""
     },
+    plate4: {
+      src: "Berlin.PNG",
+      required: true,
+      zoom: true,
+      alt: { fr: "Berlin, Zied Lasram", en: "Berlin, Zied Lasram" },
+      caption: { fr: "Berlin", en: "Berlin" },
+      credit: ""
+    },
+    plate5: {
+      src: "octopus mosaic.PNG",
+      required: true,
+      zoom: true,
+      alt: { fr: "Mosaïque au poulpe, Zied Lasram", en: "Octopus mosaic, Zied Lasram" },
+      caption: { fr: "Octopus mosaic", en: "Octopus mosaic" },
+      credit: ""
+    },
+    plate6: {
+      src: "Griffonnages.png",
+      required: true,
+      zoom: true,
+      alt: { fr: "Griffonnages, Zied Lasram", en: "Griffonnages, Zied Lasram" },
+      caption: { fr: "Griffonnages", en: "Griffonnages" },
+      credit: ""
+    },
+    studio1: {
+      src: "Zied en action.PNG",
+      required: true,
+      zoom: false,
+      alt: { fr: "Zied Lasram au travail dans l’atelier", en: "Zied Lasram at work in the studio" },
+      caption: { fr: "Zied en action", en: "Zied en action" },
+      credit: ""
+    },
+    studio2: {
+      src: "Zied Lasram photo.PNG",
+      required: true,
+      zoom: false,
+      alt: { fr: "Zied Lasram dessinant", en: "Zied Lasram drawing" },
+      caption: { fr: "Zied Lasram", en: "Zied Lasram" },
+      credit: ""
+    },
+    forging: {
+      src: "Zied Forging.PNG",
+      required: true,
+      zoom: false,
+      alt: { fr: "Zied Lasram dans l’atelier", en: "Zied Lasram in the workshop" },
+      caption: { fr: "Forging", en: "Forging" },
+      credit: ""
+    },
+    djerba: {
+      src: "Zied Lasram Djerba.PNG",
+      required: true,
+      zoom: false,
+      alt: { fr: "Zied Lasram à Djerba", en: "Zied Lasram in Djerba" },
+      caption: { fr: "Djerba", en: "Djerba" },
+      credit: ""
+    },
+    basel2: {
+      src: "Zied Lasram Basel art 2.PNG",
+      required: true,
+      zoom: false,
+      alt: { fr: "Trois œuvres de Zied Lasram exposées à Bâle", en: "Three works by Zied Lasram shown in Basel" },
+      caption: { fr: "Basel", en: "Basel" },
+      credit: ""
+    },
+    article: {
+      src: "Zied Lasram Article.PNG",
+      required: true,
+      zoom: false,
+      alt: { fr: "Page imprimée sur Zied Lasram", en: "Printed page about Zied Lasram" },
+      caption: { fr: "Article", en: "Article" },
+      credit: ""
+    },
     avatars: {
-      src: "assets/images/exhibitions/avatars-2009.jpg",
+      src: "",
       required: false,
       zoom: false,
       alt: {
@@ -62,7 +134,7 @@
       credit: ""
     },
     djerbahood: {
-      src: "assets/images/djerbahood/erriadh.jpg",
+      src: "",
       required: false,
       zoom: false,
       alt: {
@@ -76,7 +148,7 @@
       credit: "Galerie Itinerrance / Aline Deschamps"
     },
     kairos: {
-      src: "assets/images/exhibitions/kairos-2016.jpg",
+      src: "",
       required: false,
       zoom: false,
       alt: {
@@ -87,7 +159,7 @@
       credit: ""
     },
     basel: {
-      src: "assets/images/exhibitions/bale-2016.jpg",
+      src: "Zied Lasram Art Basel.PNG",
       required: false,
       zoom: false,
       alt: {
@@ -98,7 +170,7 @@
       credit: ""
     },
     jaou: {
-      src: "assets/images/exhibitions/jaou-2018.jpg",
+      src: "",
       required: false,
       zoom: false,
       alt: {
@@ -109,7 +181,7 @@
       credit: ""
     },
     calliste: {
-      src: "assets/images/exhibitions/calliste-2023.jpg",
+      src: "",
       required: false,
       zoom: false,
       alt: {
@@ -120,7 +192,7 @@
       credit: ""
     },
     compassion: {
-      src: "assets/images/artworks/compassion.jpg",
+      src: "",
       required: false,
       zoom: false,
       alt: {
@@ -134,7 +206,7 @@
       credit: ""
     },
     kapitalis: {
-      src: "assets/images/press/kapitalis-bale-2016.jpg",
+      src: "",
       required: false,
       zoom: false,
       alt: {
@@ -145,7 +217,7 @@
       credit: ""
     },
     webdo: {
-      src: "assets/images/press/webdo-calliste-2023.jpg",
+      src: "",
       required: false,
       zoom: false,
       alt: {
