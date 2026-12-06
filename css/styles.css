@@ -196,7 +196,7 @@ main {
 }
 
 .hero {
-  padding-block: clamp(3.5rem, 9vw, 7rem) clamp(4rem, 10vw, 8rem);
+  padding-block: clamp(3.5rem, 9vw, 7rem) clamp(1.25rem, 3vw, 2rem);
 }
 
 .kicker,
@@ -266,8 +266,8 @@ main {
   content: "";
   display: block;
   width: 1px;
-  height: 2.75rem;
-  margin-top: 0.85rem;
+  height: 1.35rem;
+  margin-top: 0.55rem;
   background: var(--taupe);
   transform-origin: top center;
   animation: hint 2.6s ease-in-out infinite;
@@ -275,6 +275,10 @@ main {
 
 .chapter {
   padding-block: clamp(4.5rem, 11vw, 8.5rem);
+}
+
+.hero + .chapter {
+  padding-top: clamp(0.75rem, 2vw, 1.5rem);
 }
 
 .chapter + .chapter,
